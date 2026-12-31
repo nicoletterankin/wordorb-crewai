@@ -31,8 +31,8 @@ from crewai import Agent
 
 researcher = Agent(
     role="Vocabulary Researcher",
-    goal="Research words thoroughly using the WordOrb dictionary and knowledge graph.",
-    backstory="You are a linguist with access to the WordOrb 162K-word corpus.",
+    goal="Research words thoroughly using the Word Orb dictionary and knowledge graph.",
+    backstory="You are a linguist with access to the Word Orb 162K-word corpus.",
     tools=[lookup_word, query_word_graph],
 )
 ```
