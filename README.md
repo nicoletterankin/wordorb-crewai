@@ -20,7 +20,7 @@ Get a Word Orb API key at [wordorb.ai/pricing](https://wordorb.ai/pricing).
 | `lookup_word` | Dictionary lookup -- IPA, definition, etymology, 47 languages |
 | `get_lesson` | 5-phase lesson (hook/story/wonder/action/wisdom) |
 | `get_quiz` | Day-aligned quiz questions (6 types) |
-| `get_random_quiz` | Random questions from the 21K question bank |
+| `get_random_quiz` | Random questions from the question bank |
 | `query_word_graph` | Knowledge graph: word-to-lesson connections |
 
 ## Quick start -- use individual tools
